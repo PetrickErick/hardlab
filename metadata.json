@@ -1,0 +1,6 @@
+{
+  "name": "HardLab — Laboratório Virtual de Hardware",
+  "description": "HardLab — Laboratório Virtual de Hardware. Aprenda. Conecte. Monte. Jogo educacional interativo para aprender a montar um computador do zero, peça por peça, direto no navegador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
